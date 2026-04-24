@@ -1,0 +1,13 @@
+# Environments
+venv/
+env/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Large Library Files (Optional - if you want to keep repo small)
+# *.lib
+
+# OS files
+.DS_Store
